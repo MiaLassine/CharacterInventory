@@ -22,7 +22,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        string[] itemNames = {"Diamond Sword", "DiamondPickaxe", "Golden Apple", "Oak Plank"};
+        string[] itemNames = {"Diamond Sword", "Diamond Pickaxe", "Golden Apple", "Oak Plank"};
         int[] itemQuantities = {1, 1, 24, 64};
         int[] itemValues = {100, 100, 10, 2};
 
